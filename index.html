@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0%;
+        font-family: "gilroy";
+        box-sizing: border-box;
+    }
+
+    body {
+        width: 100%;
+        height: 100%;
+        background-color: #222;
+    }
+
+    input {
+        display: block;
+        margin-bottom: 10px;
+    }
+
+    #main {
+        padding: 30px;
+        width: 100%;
+        background-color: #222;
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+        gap: 20px;
+    }
+
+    .card {
+        max-width: 300px;
+        margin: 20px 0;
+        border-radius: 10px;
+        display: inline-block;
+        padding: 20px;
+        border: 1px solid #555;
+        color: white;  
+    }
+
+    h5 {
+        color: white;
+        margin-top: 10px;
+    }
+
+    .profile {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        overflow: hidden;
+    }
+
+    .profile img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+</style>
+</head>
+<body>
+
+<div id="main">
+    <form>
+        <input type="text" placeholder="name">
+        <input type="text" placeholder="age">
+        <input type="email" placeholder="email">
+        <input type="text" placeholder="profile picture">
+        <input type="submit" value="submit">
+    </form>
+</div>
+
+<div class="card">
+    <div class="profile">
+        <img src="https://images.unsplash.com/photo-1544502062-f82887f03d1c?q=80&w=1259&auto=format&fit=crop">
+    </div>
+
+    <h5>Yashoo</h5>
+    <p>Gamer</p>
+    <p>Like all girls.</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
